@@ -1,0 +1,46 @@
+.field {
+  display: grid;
+  gap: 7px;
+  color: #475467;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.field select {
+  appearance: none;
+  width: 100%;
+  border: 1px solid #cfd8e3;
+  border-radius: 6px;
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(45deg, transparent 50%, #667085 50%),
+    linear-gradient(135deg, #667085 50%, transparent 50%);
+  background-position:
+    calc(100% - 18px) 50%,
+    calc(100% - 13px) 50%;
+  background-size:
+    5px 5px,
+    5px 5px;
+  background-repeat: no-repeat;
+  color: #17202a;
+  font: inherit;
+  font-weight: 500;
+  padding: 0 38px 0 12px;
+}
+
+.default {
+  min-width: 150px;
+}
+
+.default select {
+  height: 42px;
+}
+
+.compact {
+  grid-auto-flow: column;
+  align-items: center;
+}
+
+.compact select {
+  height: 36px;
+}

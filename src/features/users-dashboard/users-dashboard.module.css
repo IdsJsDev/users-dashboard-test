@@ -1,0 +1,10 @@
+.contentGrid {
+  height: calc(100vh - 122px);
+  min-height: 0;
+}
+
+@media (max-width: 1120px) {
+  .contentGrid {
+    height: auto;
+  }
+}

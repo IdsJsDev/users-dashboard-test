@@ -1,0 +1,14 @@
+.emptyState {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  margin: 18px;
+  border: 1px dashed #bdc8d4;
+  border-radius: 8px;
+  padding: 22px;
+  color: #475467;
+}
+
+.emptyState strong {
+  color: #17202a;
+}

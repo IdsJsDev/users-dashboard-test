@@ -1,0 +1,55 @@
+.button {
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid #cfd8e3;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #17202a;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 750;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.default {
+  border-color: #cfd8e3;
+  background: #ffffff;
+  color: #17202a;
+}
+
+.danger {
+  border-color: #f2a5a5;
+  background: #ffffff;
+  color: #912018;
+}
+
+.ghost {
+  border-color: transparent;
+  background: transparent;
+  color: #667085;
+}
+
+.ghost:hover:not(:disabled) {
+  background: #eef2f6;
+  color: #17202a;
+}
+
+.default {
+  min-height: 36px;
+  padding: 0 12px;
+}
+
+.small {
+  min-height: 28px;
+  padding: 0 10px;
+}
+
+.icon {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+}
